@@ -13,7 +13,7 @@
 
 <img src="assets/profile.jpg" width="220" alt="Jairo Saul Salas Quiñones — Technical Founder" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Technical+Founder+%C2%B7+Full-Stack+Engineer;Hola+LATAM+%E2%80%94+building+for+the+world;ADIS+%2B+Vectorify+%C2%B7+Sci-Tech)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=900&color=58A6FF&center=true&vCenter=true&width=720&lines=Technical+Founder+%C2%B7+Full-Stack+Engineer;From+LATAM+%E2%80%94+building+for+the+world;ADIS+%2B+Vectorify+%C2%B7+Sci-Tech)](https://git.io/typing-svg)
 
 **LATAM → Global** · Building products that connect people and accelerate founders
 
